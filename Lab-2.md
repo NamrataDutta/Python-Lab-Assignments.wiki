@@ -4,12 +4,12 @@
 
 [[https://github.com/NamrataDutta/Python-Lab-Assignments/blob/master/Lab2/Documentation/q1.JPG]]
 
-#Question 2
+# Question 2
 ## With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: a)Display contact by name b)Display contact by number c)Edit contact by name d)Exit Based on the above scenario, write a single program to perform the above the operations.Each time an operation is performed on the list, the contact list should be displayed 
 
 [[https://github.com/NamrataDutta/Python-Lab-Assignments/blob/master/Lab2/Documentation/q2.JPG]]
 
-#Question 3
+# Question 3
 ## Library Management System (should have classes for Person, Student, Librarian, Book etc.) 
 
 [[https://github.com/NamrataDutta/Python-Lab-Assignments/blob/master/Lab2/Documentation/q3-3.JPG]]
