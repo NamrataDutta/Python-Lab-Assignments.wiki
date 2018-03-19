@@ -4,24 +4,37 @@
 2.Save it in input.txt
 3.Apply the following on the text and show output:
 TokenizationStemmingPOS Lemmatization TrigramNamed Entity Recognition
-
+##
 import nltk
+
 from nltk.corpus import stopwords
+
 from nltk.tokenize import word_tokenize
+
 from nltk.stem import WordNetLemmatizer
+
 from nltk.tag import pos_tag
 
 #Read file
+
 my_file=open("text")
+
 s=my_file.read()
 
 #Remove all meaningless words
+
 removableWords = set(stopwords.words('english'))
+
 words_split = word_tokenize(s)
+
 usefulWords = [w for w in words_split if not w in removableWords]
+
 for w in words_split:
+
     if w not in removableWords:
+
         usefulWords.append(w)
+
 print("Tokenized:")
 print ("***********")
 print(words_split)
@@ -41,6 +54,7 @@ print(list_values1)
 
 
 #Using POS, remove all the verbs
+
 o=pos_tag(usefulWords)
 print("POS tagging:")
 print ("*******")
@@ -55,6 +69,7 @@ print ("*********")
 print(list_values2)
 
 #Calculate the word frequency of the remaining words
+
 import collections
 counter=collections.Counter(list_values2)
 print("count of words:")
@@ -62,6 +77,7 @@ print ("*********")
 print(counter)
 
 #Summary consisting of sentences with most repeated words.
+
 print("Summary:")
 print ("*********")
 for l in open("my_data"):
