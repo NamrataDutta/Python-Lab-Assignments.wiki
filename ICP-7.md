@@ -1,9 +1,9 @@
 # ICP 7
 
 ## Extract the following web URL text using BeautifulSouphttps://en.wikipedia.org/wiki/Python_(programming_language)
-2.Save it in input.txt
-3.Apply the following on the text and show output:
-TokenizationStemmingPOS Lemmatization TrigramNamed Entity Recognition
+## 2.Save it in input.txt
+## 3.Apply the following on the text and show output:
+## TokenizationStemmingPOS Lemmatization TrigramNamed Entity Recognition
 ##
 import nltk
 
