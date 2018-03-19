@@ -1,6 +1,7 @@
 # ICP 6
 
 ## Implementing Naïve Bayes method using scikit-learn library
+
 from sklearn import datasets,metrics
 from sklearn.naive_bayes import GaussianNB
 from sklearn.model_selection import KFold
@@ -30,7 +31,7 @@ X = dataset.iloc[:,:].values
 
 # Using the elbow method to find the optimal number of clusters
 from sklearn.cluster import KMeans
-#Within cluster sum of squares wcss
+# Within cluster sum of squares wcss
 wcss = []
 for i in range(1, 11):
     kmeans = KMeans(n_clusters = i, init = 'k-means++', random_state = 123)
@@ -43,6 +44,7 @@ plt.ylabel('WCSS')
 plt.show()
 
 # Fitting K-Means to the dataset to 3 clusters based on the observation form elbow method
+
 kmeans = KMeans(n_clusters = 3, init = 'k-means++', random_state = 123)
 y_kmeans = kmeans.fit_predict(X)
 
